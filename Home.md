@@ -1,3 +1,3 @@
-![Diagrama de Classe](https://user-images.githubusercontent.com/101228927/191128744-74bab55c-8a18-4185-8d4c-d40db8958f7c.png)
+![Diagrama de Classe (1)](https://user-images.githubusercontent.com/101228927/192175002-b37bf687-0d99-4acd-8a69-b0696612d10b.png)
 
 ![canvas](https://user-images.githubusercontent.com/101228927/185809684-97e1cd5b-90dd-4f05-ae82-e456cd80baa2.jpg)
