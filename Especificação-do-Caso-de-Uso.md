@@ -1,0 +1,1 @@
+[Caso de uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9724921/Caso.de.uso.pdf)
