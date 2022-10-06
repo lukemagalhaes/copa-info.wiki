@@ -1,4 +1,4 @@
-[Caso de uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9724921/Caso.de.uso.pdf)
+![Especificação do Caso de Uso](https://user-images.githubusercontent.com/55806524/194317123-2b4670e8-b119-491e-81c4-89b79e1135d0.png)
 
 ![Caso de Uso UML Copa do Mundo (1)](https://user-images.githubusercontent.com/101228927/193955574-d6db4fa3-fd55-48ed-b8ab-113f8082f4c5.png)
 
