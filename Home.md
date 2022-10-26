@@ -1,6 +1,6 @@
 ![Especificação do Caso de Uso](https://user-images.githubusercontent.com/55806524/194317123-2b4670e8-b119-491e-81c4-89b79e1135d0.png)
 
-![Caso de Uso UML Copa do Mundo (2)](https://user-images.githubusercontent.com/101228927/197885514-6afa7314-8054-4f8a-af4f-a993f91d3a68.png)
+![Caso de Uso UML Copa do Mundo (3)](https://user-images.githubusercontent.com/101228927/198140135-0bbc41c9-fc11-4e65-bc10-53620a3ce4c3.png)
 
 ![Diagrama de Classe (2)](https://user-images.githubusercontent.com/101228927/197883386-47ae55e2-2ece-4ef9-b0a1-3ee0f4d21dee.png)
 
