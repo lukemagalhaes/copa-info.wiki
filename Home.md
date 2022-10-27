@@ -1,4 +1,4 @@
-[Especificação de Casos de Uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9874787/Especificacao.de.Casos.de.Uso.pdf)
+[Especificação de Casos de Uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9874805/Especificacao.de.Casos.de.Uso.pdf)
 
 ![Especificação do Caso de Uso](https://user-images.githubusercontent.com/55806524/194317123-2b4670e8-b119-491e-81c4-89b79e1135d0.png)
 
