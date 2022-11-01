@@ -1,3 +1,5 @@
+![Captura de Tela (157)](https://user-images.githubusercontent.com/101228927/199132223-f18f1521-56ac-44f0-ac30-42dfe8677eae.png)
+
 [Especificação de Casos de Uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9874805/Especificacao.de.Casos.de.Uso.pdf)
 
 ![Especificação de Casos de Uso_page-0001](https://user-images.githubusercontent.com/101228927/198383182-1f8f4466-6336-4eac-946a-63bd4ef8d6fa.jpg)
@@ -7,8 +9,6 @@
 ![Especificação de Casos de Uso_page-0005](https://user-images.githubusercontent.com/101228927/198383162-6a9a2bf5-2fc5-4cda-94b4-a0dd2ac25882.jpg)
 ![Especificação de Casos de Uso_page-0006](https://user-images.githubusercontent.com/101228927/198383167-040e8942-560e-4b47-afb3-4359c3c906c1.jpg)
 ![Especificação de Casos de Uso_page-0007](https://user-images.githubusercontent.com/101228927/198383175-a6319c73-3a2c-446e-951a-dd1b507f529a.jpg)
-
-![Especificação do Caso de Uso](https://user-images.githubusercontent.com/55806524/194317123-2b4670e8-b119-491e-81c4-89b79e1135d0.png)
 
 ![Caso de Uso UML Copa do Mundo (3)](https://user-images.githubusercontent.com/101228927/198140135-0bbc41c9-fc11-4e65-bc10-53620a3ce4c3.png)
 
