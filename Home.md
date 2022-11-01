@@ -1,4 +1,5 @@
-![Captura de Tela (157)](https://user-images.githubusercontent.com/101228927/199132223-f18f1521-56ac-44f0-ac30-42dfe8677eae.png)
+![UC02 Fluxo Principal](https://user-images.githubusercontent.com/101228927/199338602-8db02980-6b51-44be-9354-6856f04ac192.jpg)
+![UC01 Fluxo Principal](https://user-images.githubusercontent.com/101228927/199338613-dfd425ad-8d9d-428a-9cd4-ffc05b4c02c3.jpg)
 
 [Especificação de Casos de Uso.pdf](https://github.com/lukemagalhaes/copa-info/files/9874805/Especificacao.de.Casos.de.Uso.pdf)
 
